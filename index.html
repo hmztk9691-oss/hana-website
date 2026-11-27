@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f4ff">
+  <meta name="description" content="A little digital gift made especially for Hana.">
+  <title>HANA | هَنا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="ambient ambient-three" aria-hidden="true"></div>
+  <div class="word-field" id="wordField" aria-hidden="true"></div>
+
+  <div class="intro" id="intro">
+    <div class="intro-orbit orbit-one"></div>
+    <div class="intro-orbit orbit-two"></div>
+    <div class="intro-mark"><span>H</span></div>
+    <p class="intro-name">HANA</p>
+    <p class="intro-copy">في حاجة صغيرة معمولة مخصوص عشانك</p>
+    <button class="primary-button" id="openGift" type="button">
+      افتحي هديتك
+      <span class="button-arrow" aria-hidden="true">←</span>
+    </button>
+    <span class="intro-caption">A LITTLE SOMETHING FOR YOU</span>
+  </div>
+
+  <main id="mainContent" class="site-shell" aria-hidden="true">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="HANA home"><span class="brand-mark">H</span><span>HANA</span></a>
+      <span class="topbar-note">MADE JUST FOR YOU</span>
+    </header>
+
+    <section class="hero section" id="home">
+      <div class="hero-halo" aria-hidden="true"></div>
+      <div class="hero-monogram" aria-hidden="true">H</div>
+      <p class="eyebrow reveal">A PERSONAL LITTLE UNIVERSE</p>
+      <h1 class="hero-title reveal"><span>هَنا</span><span class="hero-title-en">HANA</span></h1>
+      <p class="hero-subtitle reveal">كل تفصيلة هنا معمولة مخصوص عشانك.</p>
+      <a class="scroll-cue reveal" href="#birthday"><span class="scroll-line"></span><span>كمّلي</span></a>
+    </section>
+
+    <section class="birthday section" id="birthday">
+      <div class="section-heading reveal">
+        <span class="eyebrow">YOUR DAY, YOUR STORY</span>
+        <h2>من يوم <span>16 يناير 2011</span></h2>
+        <p>عدّى من عمرك وقت، ولسه الحكاية مكملة.</p>
+      </div>
+      <div class="age-card glass-card reveal">
+        <div class="age-card-top"><span class="small-label">TIME SINCE YOUR BIRTHDAY</span><span class="tiny-h">H</span></div>
+        <div class="age-grid" id="ageCounter" aria-live="off">
+          <div class="age-unit"><strong data-unit="years">--</strong><span>سنة</span></div>
+          <div class="age-unit"><strong data-unit="months">--</strong><span>شهر</span></div>
+          <div class="age-unit"><strong data-unit="days">--</strong><span>يوم</span></div>
+          <div class="age-unit"><strong data-unit="hours">--</strong><span>ساعة</span></div>
+          <div class="age-unit"><strong data-unit="minutes">--</strong><span>دقيقة</span></div>
+          <div class="age-unit"><strong data-unit="seconds">--</strong><span>ثانية</span></div>
+        </div>
+        <div class="birthday-date"><span class="date-dot"></span> 16 / 01 / 2011</div>
+      </div>
+    </section>
+
+    <section class="message-section section" id="message">
+      <div class="section-heading reveal">
+        <span class="eyebrow">WORDS FROM ME TO YOU</span>
+        <h2>هَنا، <span>اقري الكلام ده براحتك</span></h2>
+        <p>يمكن الكلام ما يوصفش كل اللي جوايا، بس دي محاولة مني.</p>
+      </div>
+      <article class="letter-card glass-card">
+        <div class="letter-decoration" aria-hidden="true">H</div>
+        <div class="letter-top"><span class="letter-label">FOR HANA</span><span class="letter-line"></span></div>
+        <div class="letter-content" id="letterContent">
+          <p class="letter-paragraph">هَنا، كنت عايز أقولك إني بحبك أوي، وده أولًا يعني، مع إن دي أقل حاجة ممكن أقولها، بس ماشي، نمشي الدنيا.</p>
+          <p class="letter-paragraph">أنا بحبك فشخ، يعني.</p>
+          <p class="letter-paragraph">كنت عايز أقولك برضه إنك نور عيني من جوا، وعمري ما هتخلّى عنك أبدًا، مهما كانت ظروفنا.</p>
+          <p class="letter-paragraph">هفضل أحبك بكل تفاصيلك، وبكل حاجة فيكي.</p>
+          <p class="letter-paragraph">عايز أقولك إني عمري ما حبيت حد بالطريقة دي، والله بحسّك روحي من جوا.</p>
+          <p class="letter-paragraph">إنتِ دايمًا الشخص اللي بروحله وقت خنقتي ووقت زعلي.</p>
+          <p class="letter-paragraph">عمري ما يهون عليّا أزعلك، عمومًا.</p>
+          <p class="letter-paragraph">إنتِ أغلى عندي من أي حاجة تانية، وإنتِ عارفة.</p>
+          <p class="letter-paragraph">وحبيت أقولك إن الوقت اللي إحنا فيه ده مش أحسن حاجة، والله، بس كله بيعدّي.</p>
+          <p class="letter-paragraph">كل حاجة هتبقى بخير.</p>
+          <p class="letter-paragraph">أهم حاجة تكوني إنتِ بخير، وتمشي الدنيا عادي.</p>
+          <p class="letter-paragraph">مش عايزك تقلقي إني أزهق منك، ولا عايزك تخافي من البُعد. أنا معاكي في كل الحلو والوحش، وإن شاء الله هنكمّل سوا.</p>
+          <p class="letter-paragraph">عارفة ليه؟</p>
+          <p class="letter-paragraph">علشان أنا بحبك أوي، والله.</p>
+          <p class="letter-paragraph">عمري ما هتخلّى عنك لأي ظرف من الظروف.</p>
+          <p class="letter-paragraph">هفضل جنبك، وهعوضك عن أي حاجة حصلت. بس الصبر، مش عايز أكون بتاع كلام بس، إن شاء الله هيكون في فعل. هلاقي أحسن منك فين تكوني سندي بس؟</p>
+          <p class="letter-paragraph">والله عمري ما حسّيت بحد كده.</p>
+          <p class="letter-paragraph">عايز لما نتجوز وأروح من الشغل تعبان، ألاقيكي إنتِ اللي بتهوّني عليّا.</p>
+          <p class="letter-paragraph">إنتِ اللي واخداني بالحضن.</p>
+          <p class="letter-paragraph">عايزك ليا لوحدي، محدش يشاركني فيكي.</p>
+          <p class="letter-paragraph">عمومًا، مهما كتبت، عمري ما هوصف اللي جوايا.</p>
+          <p class="letter-paragraph">بس إنتِ عندي بكل الدنيا وما فيها.</p>
+          <p class="letter-paragraph">بحبك أوي على فكرة، إنتِ مش أي حد، إنتِ كل حاجة ليا.</p>
+          <p class="letter-paragraph">ربنا يديمك ليا، ويديمك في حياتي لحد مماتي.</p>
+          <p class="letter-paragraph final-line">بحبك فشخ.</p>
+        </div>
+        <div class="letter-bottom"><span>HANA</span><span>ALWAYS WITH LOVE</span></div>
+      </article>
+    </section>
+
+    <section class="ending section" id="ending">
+      <div class="ending-glow" aria-hidden="true"></div>
+      <div class="ending-monogram" aria-hidden="true">H</div>
+      <p class="eyebrow reveal">AND THAT'S THE WHOLE THING</p>
+      <h2 class="ending-name reveal">HANA</h2>
+      <p class="ending-english reveal">I LOVE YOU FOREVER</p>
+      <p class="ending-arabic reveal">إنتِ مش أي حد، إنتِ كل حاجة ليا.</p>
+      <div class="ending-rule reveal"></div>
+      <p class="footer-credit reveal">Made With Love, Just For HANA.</p>
+    </section>
+
+    <footer class="footer"><span>HANA</span><span>16.01.2011</span></footer>
+  </main>
+</body>
+</html>
